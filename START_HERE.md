@@ -63,7 +63,7 @@ node index.js
 - `SERVER_IS_RUNNING.md` - Server details
 - `README_SETUP.md` - Full setup guide
 - `test-server.html` - Quick server test
-- `admin/test-api.html` - Detailed API testing
+- `admin/test-api.html` - Detailed API testing 
 
 ## ✨ You're All Set!
 
